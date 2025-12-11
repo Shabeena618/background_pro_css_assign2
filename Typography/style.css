@@ -1,0 +1,33 @@
+h2{
+    color:red;
+    text-align: center;
+    text-decoration: overline;
+    
+    
+}
+h3{
+    color:blue;
+    text-align: left;
+    text-decoration: underline;
+}
+h4{
+    color:yellowgreen;
+    text-align: right;
+    text-decoration: line-through;
+}
+p{
+    color:blue;
+    /*text-transform: uppercase;*/
+    /*text-transform: lowercase;*/
+    text-transform: capitalize;
+    text-indent: 30px;
+    /*text-shadow: 5px 6px 7px red;*/
+    /*letter-spacing: 30px;*/
+    /*word-spacing: 30px;*/
+    /*line-height: 50px;*/
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /*font-style: italic;*/
+    font-style: normal;
+    font-weight: bold;
+}
